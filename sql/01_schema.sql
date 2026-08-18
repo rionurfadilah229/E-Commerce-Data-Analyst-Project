@@ -1,8 +1,3 @@
--- ================================================
--- 01_schema.sql
--- Skema database untuk project Data Analyst (E-commerce)
--- ================================================
-
 DROP TABLE IF EXISTS order_items;
 DROP TABLE IF EXISTS orders;
 DROP TABLE IF EXISTS products;
@@ -25,7 +20,7 @@ CREATE TABLE products (
 
 CREATE TABLE orders (
     order_id        INTEGER PRIMARY KEY,
-    customer_id     INTEGER,   -- sengaja TANPA foreign key constraint dulu, biar ada orphan record buat latihan validasi
+    customer_id     INTEGER,   
     order_date      TIMESTAMP,
     status          VARCHAR(20)
 );
