@@ -10,7 +10,7 @@ services:
       POSTGRES_PASSWORD: rio123
       POSTGRES_DB: ecommerce_da
     ports:
-      - "5433:5432"   # host:container -> pakai 5433 biar ga bentrok sama project lain yg mungkin udah pake 5432
+      - "5433:5432"   
     volumes:
       - pgdata:/var/lib/postgresql/data
       - ./sql/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql
