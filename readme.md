@@ -1,6 +1,6 @@
 # E-Commerce Data Analyst Project
 
-Portfolio project simulasi end-to-end data analyst workflow: dari data mentah hingga dashboard insight di Looker Studio.
+Portfolio project simulasi end to end data analyst workflow: dari data mentah hingga dashboard insight di Looker Studio.
 
 ## Tujuan Project
 
@@ -50,7 +50,7 @@ Dilakukan per tabel di `cleaning.ipynb`:
 | orders | Status typo/tidak konsisten, 40 baris `customer_id` orphan | Manual mapping status, dicatat sebagai data quality issue |
 | order_items | Quantity ≤ 0, 83 baris `order_id` orphan, 111 baris `product_id` orphan | Ditandai NULL, dicatat sebagai data quality issue |
 
-**Prinsip yang dipakai:** data bermasalah pada kolom numerik (`price`, `quantity`) ditandai sebagai NULL, bukan langsung menghapus barisnya — karena kolom lain pada baris tersebut masih valid dan berguna untuk analisis lain. Orphan records tidak dihapus, tapi dicatat sebagai temuan data quality.
+**Prinsip yang dipakai:** data bermasalah pada kolom numerik (`price`, `quantity`) ditandai sebagai NULL, bukan langsung menghapus barisnya karena kolom lain pada baris tersebut masih valid dan berguna untuk analisis lain. Orphan records tidak dihapus, tapi dicatat sebagai temuan data quality.
 
 ### 4. Merge & Analysis (EDA)
 4 tabel clean digabungkan (`left join`) menjadi satu dataset analysis-ready, lalu dianalisis untuk menjawab pertanyaan bisnis:
