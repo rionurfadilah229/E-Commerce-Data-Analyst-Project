@@ -4,7 +4,7 @@ Portfolio project simulasi end-to-end data analyst workflow: dari data mentah (d
 
 ## Tujuan Project
 
-Mensimulasikan tugas data analyst sehari-hari: menerima data mentah dari database, membersihkannya, menganalisis, lalu menyajikan insight yang bisa dipahami.
+Mensimulasikan tugas data analyst sehari-hari: menerima data mentah dari database, membersihkannya, menganalisis, lalu menyajikan insight dalam bentuk dashboard yang bisa dipahami stakeholder non-teknis.
 
 ## Tech Stack
 
@@ -78,4 +78,5 @@ Dataset hasil merge diekspor ke CSV (`merged_for_looker.csv`), diupload ke Googl
 - Data cleaning: missing values, duplicates, standardization, outlier handling
 - Data quality assessment: referential integrity check
 - Exploratory data analysis dengan pandas
+- Dashboard design & visualization di Looker Studio
 - Dokumentasi project data analyst
