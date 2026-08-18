@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15
+    container_name: ecommerce_da_db
+    restart: always
+    environment:
+      POSTGRES_USER: rio
+      POSTGRES_PASSWORD: rio123
+      POSTGRES_DB: ecommerce_da
+    ports:
+      - "5433:5432"   # host:container -> pakai 5433 biar ga bentrok sama project lain yg mungkin udah pake 5432
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./sql/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql
+      - ./sql/02_seed_dummy_data.sql:/docker-entrypoint-initdb.d/02_seed_dummy_data.sql
+
+volumes:
+  pgdata:
