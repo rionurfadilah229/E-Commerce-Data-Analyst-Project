@@ -1,6 +1,6 @@
 # E-Commerce Data Analyst Project
 
-Portfolio project simulasi end-to-end data analyst workflow: dari data mentah (dengan berbagai masalah kualitas data yang disengaja) hingga dashboard insight di Looker Studio.
+Portfolio project simulasi end-to-end data analyst workflow: dari data mentah hingga dashboard insight di Looker Studio.
 
 ## Tujuan Project
 
