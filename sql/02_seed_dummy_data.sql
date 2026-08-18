@@ -1,14 +1,3 @@
--- ================================================
--- 02_seed_dummy_data.sql
--- Generate dummy data + sengaja disisipin data "kotor"
--- Jalankan SETELAH 01_schema.sql
--- Target: PostgreSQL (pakai generate_series & random)
--- ================================================
-
--- ================================
--- 1. CUSTOMERS (1000 baris)
--- kotoran: city NULL, casing nama tidak konsisten, ada duplicate row
--- ================================
 INSERT INTO customers (customer_id, name, city, email, registered_at)
 SELECT
     gs AS customer_id,
