@@ -63,6 +63,8 @@ Dilakukan per tabel di `cleaning.ipynb`:
 
 ### 5. Visualization (Looker Studio)
 Dataset hasil merge diekspor ke CSV (`merged_for_looker.csv`), diupload ke Google Sheets, lalu dikoneksikan ke Looker Studio untuk membangun dashboard interaktif.
+https://datastudio.google.com/reporting/ae6962d4-615e-4290-847c-6fd292c003ba
+
 
 ## Key Insights
 
